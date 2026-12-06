@@ -1,3 +1,4 @@
 donnees/
 _cache_parquet/
 .ipynb_checkpoints/
+sorties/

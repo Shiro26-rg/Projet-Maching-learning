@@ -1,0 +1,4 @@
+date,etape,nom,attendu,reference,obtenu,delta,barre,verdict,auteur
+2026-12-06,4.3,feuilles_10,"baisse du coût d'environ 0,005 : des feuilles plus petites isolent mieux les petits groupes à risque",0.5573,0.5621,0.0048,0.0074,dans le bruit,AKPOTIN Fresnel (P3)
+2026-12-06,4.6,encodage_cible,"baisse du coût d'environ 0,003 : un taux de défaut par modalité est un ordre qui a du sens, contrairement à l'ordinal",0.5573,0.5575,0.0002,0.0074,dans le bruit,AKPOTIN Fresnel (P3)
+2026-12-06,4.8,colonne_bruit,"aucun effet : |delta| inférieur à la barre de bruit, la colonne ne porte aucune information",0.5573,0.5557,-0.0015,0.0074,dans le bruit,AKPOTIN Fresnel (P3)
