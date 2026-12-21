@@ -3,3 +3,4 @@ _cache_parquet/
 .ipynb_checkpoints/
 sorties/*.pkl
 sorties/*.parquet
+__pycache__/
